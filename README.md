@@ -11,13 +11,14 @@ Website: **https://outilsia.fr** · Versions: [outilsia.fr/versions](https://out
 | [Local Cockpit](https://outilsia.fr/scanner-ia-local) | Scans the PC and Ollama, ranks compatible models, installs one after confirmation, benchmarks it | 0.1.1-beta | Windows x64, Linux | Source visible here, no open-source licence |
 | [Maestro](https://outilsia.fr/maestro) | Makes Ollama models and Claude, Codex or Grok CLI sessions work as a team, with your tests deciding the result | 0.7.1 public preview | Windows 11 (WSL for cloud sessions), Linux | Free to use |
 | [SiliconCote](https://outilsia.fr/telecharger-siliconcote) | Collects and dates AI hardware prices on your computer, composes a machine around the parts you own | 0.4.5 experimental preview | Windows x64, Linux x64 | MIT |
-| [Cadence](https://outilsia.fr/telecharger-cadence) | Tracks AI subscriptions, quotas and deadlines locally | 0.1.18 experimental preview | Windows x64, Linux x64 | MIT |
+| [Accord](https://outilsia.fr/telecharger-accord) | **New** — Unifies, measures (tokens & HTTP), cleans zombies and syncs MCP servers across Windows & WSL CLIs, with 5-tool meta-MCP | 0.4.0 | Windows x64, Linux x64 | Free to use |
+| [Cadence](https://outilsia.fr/telecharger-cadence) | Tracks 6 AI CLIs (Codex, Claude Code, Grok, Antigravity, OpenCode, Cursor), 7-tool MCP router, subscriptions & budgets locally | 0.2.0 | Windows x64, Linux x64 | Free / Pro |
 | [ScoreBot](https://outilsia.fr/telecharger-scorebot) | Audits the SEO foundations and readability of your sites | 0.2.0 beta | Windows x64, Linux x86_64 | MIT |
 | [Vintage AI Studio](https://outilsia.fr/vintage-ai-studio) | Draws and composes for Amiga, prepares Atari ST visuals, builds bootable Amiga disks | 0.1.0 | Windows x64 | MIT |
 
 Downloads and SHA-256 checksums: **https://outilsia.fr/telecharger**. Windows executables are not Authenticode-signed; [verify a download](https://outilsia.fr/verifier-telechargement).
 
-Release pages: [outilsia-local-cockpit](https://github.com/drakkB/outilsia-local-cockpit) · [outilsia-maestro](https://github.com/drakkB/outilsia-maestro) · [outilsia-siliconcote](https://github.com/drakkB/outilsia-siliconcote)
+Release pages: [outilsia-accord](https://github.com/drakkB/outilsia-accord) · [outilsia-cadence](https://github.com/drakkB/outilsia-cadence) · [outilsia-local-cockpit](https://github.com/drakkB/outilsia-local-cockpit) · [outilsia-maestro](https://github.com/drakkB/outilsia-maestro) · [outilsia-siliconcote](https://github.com/drakkB/outilsia-siliconcote)
 
 Also available as web tools: [MemoryForge](https://outilsia.fr/memoryforge) and [PromptForge](https://outilsia.fr/promptforge).
 
